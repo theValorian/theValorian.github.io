@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Space Dodger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Start Screen -->
+  <div id="startScreen">
+    <h1>🚀 Space Dodger</h1>
+    <button id="startButton" onclick="startGame()">Start Game</button>
+    <p class="hint">Use ← → to move, ↑ or Space to jump<br>Press Space after Game Over to restart</p>
+  </div>
+
+  <!-- Game Area -->
+  <div id="gameArea">
+    <div id="player"></div>
+    <div id="score">Score: 0</div>
+    <div id="highScore">High Score: 0</div>
+    <div id="gameOver">Game Over! Press Space to Restart</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
